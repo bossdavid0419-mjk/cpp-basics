@@ -1,0 +1,20 @@
+# C++ 기초 복습
+
+복학 준비하면서 C++ 기초를 다시 다지는 학습 기록입니다.
+자율주행·ROS 2 개발을 목표로 하고 있습니다.
+
+## 학습 기록
+
+| Day | 주제 | 주요 내용 | 노트 | 코드 |
+|:---:|---|---|:---:|:---:|
+| 18 | C++ 시작 | 컴파일, 자료형, cin/cout, 입력 실패 처리 | [📝](./notes/day18.md) | [💻](./day_18) |
+
+## 컴파일과 실행
+
+```bash
+clang++ -std=c++17 -Wall day_18/hello.cpp -o day_18/hello.out
+./day_18/hello.out
+```
+
+## 관련 저장소
+- [python-basics](https://github.com/bossdavid0419-mjk/python-basics): Python 기초와 할 일 관리 프로그램
