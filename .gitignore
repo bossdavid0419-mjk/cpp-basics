@@ -1,0 +1,9 @@
+# 컴파일된 실행 파일
+*.out
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
