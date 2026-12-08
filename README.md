@@ -11,6 +11,7 @@
 | 19 | 조건문·반복문·배열 | `if`/`else if`, `for`·범위 `for`, `while`, 배열, `std::size()`, `static_cast` | [📝](./notes/day19.md) | [💻](./day_19) |
 | 20 | std::string·함수 | `find`, `substr`, 함수 선언·정의, `void`, 배열을 함수에 넘기기 | [📝](./notes/day20.md) | [💻](./day_20) |
 | 21 | 포인터 | 주소 `&`, `int*`·`*`, 함수에 포인터 넘기기(`swap`), 배열과 포인터 `*(arr + i)` | [📝](./notes/day21.md) | [💻](./day_21) |
+| 22 | 참조자·2주차 정리 | `int&`, 포인터 vs 참조자, 함수에 참조자 넘기기, `const` 참조자, 값 여러 개 돌려주기 | [📝](./notes/day22.md) | [💻](./day_22) |
 
 ## 컴파일과 실행
 
